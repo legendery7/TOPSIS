@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+packages/
+*.db
+.env
+Thumbs.db
+.DS_Store
